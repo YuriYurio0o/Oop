@@ -1,6 +1,4 @@
-/** Health calculation solutions (18-21). General estimates only, not medical advice. */
 public class HealthSolutions {
-
     public static void menu() {
         System.out.println("\nHEALTH CALCULATIONS");
         System.out.println("1. Body Mass Index (BMI)");
@@ -17,7 +15,6 @@ public class HealthSolutions {
             default: Display.note("Invalid choice.");
         }
     }
-
     static void bmi() {
         Display.header("Body Mass Index (BMI)", "BMI = weight (kg) / height (m)^2");
         double w = Input.positive("Weight in kg: ");
@@ -32,7 +29,6 @@ public class HealthSolutions {
         else category = "Obese";
         Display.note("Category (adult guideline): " + category);
     }
-
     static void bmr() {
         Display.header("Basal Metabolic Rate (Mifflin-St Jeor)",
                 "Male: 10w + 6.25h - 5a + 5    Female: 10w + 6.25h - 5a - 161");
@@ -49,7 +45,6 @@ public class HealthSolutions {
         Display.note("  Moderately active: " + Display.fmt(result * 1.55));
         Display.note("  Very active      : " + Display.fmt(result * 1.725));
     }
-
     static void heartRate() {
         Display.header("Maximum heart rate and target zone",
                 "Max HR = 220 - age    Target zone = 50% to 85% of Max HR");
@@ -59,7 +54,6 @@ public class HealthSolutions {
         Display.note("Target zone: " + Display.fmt(max * 0.50) + " to "
                 + Display.fmt(max * 0.85) + " bpm");
     }
-
     static void waterIntake() {
         Display.header("Daily water intake estimate",
                 "Water (liters) = weight (kg) x 0.033  (general estimate)");
@@ -67,3 +61,5 @@ public class HealthSolutions {
         Display.answer("Suggested water intake (liters per day)", w * 0.033);
     }
 }
+
+

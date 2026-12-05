@@ -1,6 +1,4 @@
-/** Percentage and money solutions (22-25). */
 public class MoneySolutions {
-
     public static void menu() {
         System.out.println("\nPERCENTAGE AND MONEY");
         System.out.println("1. Percentage of a number");
@@ -17,7 +15,6 @@ public class MoneySolutions {
             default: Display.note("Invalid choice.");
         }
     }
-
     static void percentOf() {
         Display.header("Percentage of a number", "Result = (percent / 100) x number");
         double p = Input.number("Percent: ");
@@ -25,7 +22,6 @@ public class MoneySolutions {
         Display.note("Result = (" + p + " / 100) x " + n);
         Display.answer("Result", p / 100.0 * n);
     }
-
     static void percentChange() {
         Display.header("Percentage increase or decrease", "Change % = (new - old) / old x 100");
         double oldV = Input.number("Old value (not 0): ");
@@ -38,7 +34,6 @@ public class MoneySolutions {
         Display.note("Change % = (" + newV + " - " + oldV + ") / " + oldV + " x 100");
         Display.answer(change >= 0 ? "Percent increase" : "Percent decrease", Math.abs(change));
     }
-
     static void simpleInterest() {
         Display.header("Simple interest", "I = P x r x t    Total = P + I");
         double p = Input.positive("Principal (P): ");
@@ -49,7 +44,6 @@ public class MoneySolutions {
         Display.answer("Interest", interest);
         Display.answer("Total amount", p + interest);
     }
-
     static void compoundInterest() {
         Display.header("Compound interest", "A = P(1 + r/n)^(nt)");
         double p = Input.positive("Principal (P): ");
@@ -62,3 +56,4 @@ public class MoneySolutions {
         Display.answer("Interest earned", amount - p);
     }
 }
+

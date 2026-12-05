@@ -1,10 +1,6 @@
 import java.util.Scanner;
-
-/** Handles all keyboard input with validation. */
 public class Input {
-
     private static final Scanner in = new Scanner(System.in);
-
     public static double number(String prompt) {
         while (true) {
             System.out.print(prompt);

@@ -1,6 +1,4 @@
-/** Speed, Distance and Time solutions (14-17). */
 public class SpeedDistanceTimeSolutions {
-
     public static void menu() {
         System.out.println("\nSPEED, DISTANCE AND TIME");
         System.out.println("1. Find speed");
@@ -17,7 +15,6 @@ public class SpeedDistanceTimeSolutions {
             default: Display.note("Invalid choice.");
         }
     }
-
     static void findSpeed() {
         Display.header("Find speed", "Speed = Distance / Time");
         double d = Input.positive("Distance: ");
@@ -25,7 +22,6 @@ public class SpeedDistanceTimeSolutions {
         Display.note("Speed = " + d + " / " + t);
         Display.answer("Speed (distance units per time unit)", d / t);
     }
-
     static void findDistance() {
         Display.header("Find distance", "Distance = Speed x Time");
         double s = Input.positive("Speed: ");
@@ -33,7 +29,6 @@ public class SpeedDistanceTimeSolutions {
         Display.note("Distance = " + s + " x " + t);
         Display.answer("Distance", s * t);
     }
-
     static void findTime() {
         Display.header("Find time", "Time = Distance / Speed");
         double d = Input.positive("Distance: ");
@@ -45,7 +40,6 @@ public class SpeedDistanceTimeSolutions {
         int minutes = (int) Math.round((t - hours) * 60);
         Display.note("If time is in hours: " + hours + " h " + minutes + " min");
     }
-
     static void averageSpeed() {
         Display.header("Average speed of a two-part trip",
                 "Average speed = Total distance / Total time");
@@ -59,3 +53,5 @@ public class SpeedDistanceTimeSolutions {
         Display.answer("Average speed", (d1 + d2) / (t1 + t2));
     }
 }
+
+

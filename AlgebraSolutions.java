@@ -1,6 +1,5 @@
 /** Algebra solutions (8-13). */
 public class AlgebraSolutions {
-
     public static void menu() {
         System.out.println("\nALGEBRA");
         System.out.println("1. Linear equation (ax + b = c)");
@@ -21,7 +20,6 @@ public class AlgebraSolutions {
             default: Display.note("Invalid choice.");
         }
     }
-
     static void linearEquation() {
         Display.header("Linear equation", "ax + b = c  ->  x = (c - b) / a");
         double a = Input.number("a: ");
@@ -36,7 +34,6 @@ public class AlgebraSolutions {
         Display.note("x = (" + c + " - " + b + ") / " + a);
         Display.answer("x", (c - b) / a);
     }
-
     static void quadraticEquation() {
         Display.header("Quadratic equation", "x = (-b +/- sqrt(b^2 - 4ac)) / 2a");
         double a = Input.number("a: ");
@@ -63,7 +60,6 @@ public class AlgebraSolutions {
             Display.note("x2 = " + Display.fmt(real) + " - " + Display.fmt(imag) + "i");
         }
     }
-
     static void slope() {
         Display.header("Slope of a line", "m = (y2 - y1) / (x2 - x1)");
         double x1 = Input.number("x1: ");
@@ -77,7 +73,6 @@ public class AlgebraSolutions {
         Display.note("m = (" + y2 + " - " + y1 + ") / (" + x2 + " - " + x1 + ")");
         Display.answer("Slope", (y2 - y1) / (x2 - x1));
     }
-
     static void pointDistance() {
         Display.header("Distance between two points",
                 "d = sqrt((x2 - x1)^2 + (y2 - y1)^2)");
@@ -88,7 +83,6 @@ public class AlgebraSolutions {
         Display.note("d = sqrt((" + x2 + " - " + x1 + ")^2 + (" + y2 + " - " + y1 + ")^2)");
         Display.answer("Distance", Math.sqrt(Math.pow(x2 - x1, 2) + Math.pow(y2 - y1, 2)));
     }
-
     static void arithmeticSequence() {
         Display.header("Arithmetic sequence", "an = a1 + (n - 1)d    Sn = n/2 x (a1 + an)");
         double a1 = Input.number("First term (a1): ");
@@ -99,7 +93,6 @@ public class AlgebraSolutions {
         Display.answer("nth term", an);
         Display.answer("Sum of n terms", n / 2.0 * (a1 + an));
     }
-
     static void geometricSequence() {
         Display.header("Geometric sequence",
                 "an = a1 x r^(n-1)    Sn = a1(1 - r^n) / (1 - r)");
@@ -112,3 +105,4 @@ public class AlgebraSolutions {
         Display.answer("Sum of n terms", sum);
     }
 }
+

@@ -1,9 +1,7 @@
 import java.math.BigInteger;
 import java.util.Arrays;
 
-/** Statistics and counting solutions (26-30). */
 public class StatisticsSolutions {
-
     public static void menu() {
         System.out.println("\nSTATISTICS AND COUNTING");
         System.out.println("1. Mean (average)");
@@ -22,20 +20,17 @@ public class StatisticsSolutions {
             default: Display.note("Invalid choice.");
         }
     }
-
     private static double sum(double[] data) {
         double s = 0;
         for (double v : data) s += v;
         return s;
     }
-
     static void mean() {
         Display.header("Mean (average)", "Mean = sum of values / number of values");
         double[] data = Input.numberList();
         Display.note("Sum = " + Display.fmt(sum(data)) + ", Count = " + data.length);
         Display.answer("Mean", sum(data) / data.length);
     }
-
     static void median() {
         Display.header("Median", "Sort the values, then take the middle one "
                 + "(or the average of the two middle ones)");
@@ -49,7 +44,6 @@ public class StatisticsSolutions {
                 : (sorted[n / 2 - 1] + sorted[n / 2]) / 2.0;
         Display.answer("Median", result);
     }
-
     static void standardDeviation() {
         Display.header("Standard deviation",
                 "Population: sqrt(sum((x - mean)^2) / N)    "
@@ -66,7 +60,6 @@ public class StatisticsSolutions {
             Display.note("Sample standard deviation needs at least 2 values.");
         }
     }
-
     static void permutation() {
         Display.header("Permutation (order matters)", "nPr = n! / (n - r)!");
         int n = Input.positiveWhole("n (total items): ");
@@ -80,7 +73,6 @@ public class StatisticsSolutions {
         Display.note("nPr = " + n + "! / " + (n - r) + "!");
         Display.note(">> Permutations = " + result);
     }
-
     static void combination() {
         Display.header("Combination (order does not matter)", "nCr = n! / (r! x (n - r)!)");
         int n = Input.positiveWhole("n (total items): ");
@@ -98,3 +90,4 @@ public class StatisticsSolutions {
         Display.note(">> Combinations = " + result);
     }
 }
+

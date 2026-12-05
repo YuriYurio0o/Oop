@@ -1,15 +1,3 @@
-/**
- * MathSolutionHelper (main class)
- * A console program for students who forget how to solve common math problems.
- * Pick a category, pick a problem, type in the required values, and the
- * program shows the formula, the steps, and the answer.
- *
- * 30 coded solutions:
- *   Geometry (7), Algebra (6), Speed/Distance/Time (4),
- *   Health (4), Percentage and Money (4), Statistics and Counting (5)
- *
- * Compile: javac *.java      Run: java MathSolutionHelper
- */
 public class MathSolutionHelper {
 
     public static void main(String[] args) {
