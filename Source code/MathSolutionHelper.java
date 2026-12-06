@@ -28,3 +28,4 @@ public class MathSolutionHelper {
         System.out.println("Good luck with your studies!");
     }
 }
+
